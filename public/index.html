@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Farm</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="plant.png" class="title" alt="logo">
+      <h2 class="title">Smart Farm</h2>
+    </div>
+
+    <!-- Hamburger menu for mobile -->
+    
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Dashboard</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="cropguide.html">Crop Guide</a>
+      <a href="market.html">Market</a>
+      <a href="soiltest.html">Soil Test</a>
+      <a href="ai-assistant.html">AI Assistant</a>
+    </nav>
+    
+    <!-- User account icon -->
+    <div class="user-icon">
+      <img src="user.png" alt="User Account">
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Smart Farming for <span>Better Harvests</span></h1>
+    <p>Make informed decisions about what to grow, how to grow, and where to sell. Get personalized farming guidance with our AI-powered platform.</p>
+
+    <div class="hero-buttons">
+      <button class="primary-btn" onclick="scrolling()">Start Smart Farming</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <div class="icon">📈</div>
+        <h3>40% Higher Profits</h3>
+        <p>Average increase in farm profitability</p>
+      </div>
+
+      <div class="stat-item">
+        <div class="icon">🛡️</div>
+        <h3>Risk-Free Guidance</h3>
+        <p>Data-driven recommendations</p>
+      </div>
+
+      <div class="stat-item">
+        <div class="icon">👨‍🌾</div>
+        <h3>10,000+ Farmers</h3>
+        <p>Trust our platform daily</p>
+      </div>
+    </div>
+    <div id="space"></div>
+  <!-- Latest Farming Methods Section -->
+  <section class="farming-section">
+    <h2 class="section-title">Latest Farming Methods</h2>
+    <p class="section-subtitle">
+      Discover how modern technology is revolutionizing agriculture with these innovative practices
+    </p>
+
+    <div class="farming-grid">
+      <!-- 1️⃣ Precision Agriculture -->
+      <div class="farming-card">
+        <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=600&h=400&fit=crop" alt="Precision Agriculture">
+        <div class="card-content">
+          <h3>Precision Agriculture</h3>
+          <p>GPS-guided farming with variable rate technology for optimal resource utilization</p>
+          <h4>Key Benefits:</h4>
+          <ul>
+            <li>30% water savings</li>
+            <li>25% fertilizer reduction</li>
+            <li>20% yield increase</li>
+          </ul>
+          <h4>Technologies:</h4>
+          <div class="tech-tags">
+            <span>GPS Systems</span>
+            <span>Variable Rate Technology</span>
+            <span>Soil Mapping</span>
+          </div>
+          
+      <button 
+        class="learn-more-btn" 
+        data-link='<iframe width="560" height="315" src="https://www.youtube.com/embed/NPj2AcalxUw?si=RG-LS5xFjgzj-3b8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
+      >Learn More <span class="arrow">→</span></button>
+        </div>
+      </div>
+
+      <!-- 2️⃣ IoT Sensor Networks -->
+      <div class="farming-card">
+        <img src="iotfarm.webp" alt="IoT Sensor Networks">
+        <div class="card-content">
+          <h3>IoT Sensor Networks</h3>
+          <p>Real-time monitoring of soil moisture, temperature, and crop health using smart sensors</p>
+          <h4>Key Benefits:</h4>
+          <ul>
+            <li>24/7 monitoring</li>
+            <li>Early disease detection</li>
+            <li>Automated irrigation</li>
+          </ul>
+          <h4>Technologies:</h4>
+          <div class="tech-tags">
+            <span>Soil Sensors</span>
+            <span>Weather Stations</span>
+            <span>Wireless Networks</span>
+          </div>
+          <button class="learn-more-btn" data-link='<iframe width="560" height="315" src="https://www.youtube.com/embed/hXC7vCcg2xo?si=ccuzGCLrityTDp7w" title="Precision Agriculture Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'>Learn More <span class="arrow">→</span></button>
+       </div>
+      </div>
+
+      <!-- 3️⃣ Drone Technology -->
+      <div class="farming-card">
+        <img src="drone.jpg" alt="Drone Technology">
+        <div class="card-content">
+          <h3>Drone Technology</h3>
+          <p>Aerial surveillance and precision spraying for crop monitoring and treatment</p>
+          <h4>Key Benefits:</h4>
+          <ul>
+            <li>95% spray accuracy</li>
+            <li>Field mapping</li>
+            <li>Pest identification</li>
+          </ul>
+          <h4>Technologies:</h4>
+          <div class="tech-tags">
+            <span>Multispectral Cameras</span>
+            <span>GPS Navigation</span>
+            <span>Automated Spraying</span>
+          </div>
+          <button class="learn-more-btn" data-link='<iframe width="560" height="315" src="https://www.youtube.com/embed/EyNLQgJopvU?si=tc_ez1WmM9_KOwLv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'>Learn More <span class="arrow">→</span></button>
+        </div>
+      </div>
+
+      <!-- 4️⃣ Vertical Farming -->
+      <div class="farming-card">
+        <img src="verticalfarm.webp" alt="Vertical Farming">
+        <div class="card-content">
+          <h3>Vertical Farming</h3>
+          <p>Indoor farming systems with controlled environment and LED lighting</p>
+          <h4>Key Benefits:</h4>
+          <ul>
+            <li>90% less water</li>
+            <li>365-day growing</li>
+            <li>No pesticides</li>
+          </ul>
+          <h4>Technologies:</h4>
+          <div class="tech-tags">
+            <span>LED Grow Lights</span>
+            <span>Hydroponic Systems</span>
+            <span>Climate Control</span>
+          </div>
+          <button class="learn-more-btn" data-link='<iframe width="560" height="315" src="https://www.youtube.com/embed/XS6TMAiSpTY?si=T55v0hjAZ78f-7yV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'>Learn More <span class="arrow">→</span></button>
+        </div>
+      </div>
+
+      <!-- 5️⃣ AI Crop Analytics -->
+      <div class="farming-card">
+        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&h=400&fit=crop" alt="AI Crop Analytics">
+        <div class="card-content">
+          <h3>AI Crop Analytics</h3>
+          <p>Machine learning algorithms for predictive farming and yield optimization</p>
+          <h4>Key Benefits:</h4>
+          <ul>
+            <li>Predictive insights</li>
+            <li>Disease prediction</li>
+            <li>Yield forecasting</li>
+          </ul>
+          <h4>Technologies:</h4>
+          <div class="tech-tags">
+            <span>Computer Vision</span>
+            <span>Machine Learning</span>
+            <span>Data Analytics</span>
+          </div>
+          <button class="learn-more-btn" data-link='<iframe width="560" height="315" src="https://www.youtube.com/embed/_tijHjup-gM?si=5gwuMOW2ihcA4Sk2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'>Learn More <span class="arrow">→</span></button>
+        </div>
+      </div>
+
+      <!-- 6️⃣ Smart Irrigation -->
+      <div class="farming-card">
+        <img src="Smart-Irrigation-Systems.webp" alt="Smart Irrigation">
+        <div class="card-content">
+          <h3>Smart Irrigation</h3>
+          <p>Automated watering systems based on real-time soil and weather data</p>
+          <h4>Key Benefits:</h4>
+          <ul>
+            <li>40% water savings</li>
+            <li>Optimal timing</li>
+            <li>Remote control</li>
+          </ul>
+          <h4>Technologies:</h4>
+          <div class="tech-tags">
+            <span>Drip Systems</span>
+            <span>Moisture Sensors</span>
+            <span>Weather Integration</span>
+          </div>
+          <button class="learn-more-btn" data-link='<iframe width="560" height="315" src="https://www.youtube.com/embed/Ulf8E1XnhgI?si=eOtnNGuAeqjIiiYc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'>Learn More <span class="arrow">→</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Video Modal -->
+<div id="videoModal" class="modal">
+  <span class="close-btn">&times;</span> <!-- 🔹 moved outside -->
+  <div class="modal-content">
+    <div id="videoContainer"></div>
+  </div>
+</div>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
